@@ -20,7 +20,7 @@
 
 ## 설치 및 0.x에서 전환
 
-[GitHub Release v2.1.4](https://github.com/devninjadev/AfterSchoolSecretClass/releases/tag/v2.1.4)에서 `after-school-secret-class-plugin-2.1.4.zip`과 체크섬 파일을 내려받습니다. ZIP은 스킬 단독 압축파일이 아니라, 루트에 `plugin.json`이 있는 완전한 플러그인 패키지입니다.
+[GitHub Release v2.1.5](https://github.com/devninjadev/AfterSchoolSecretClass/releases/tag/v2.1.5)에서 `after-school-secret-class-plugin-2.1.5.zip`과 체크섬 파일을 내려받습니다. ZIP은 스킬 단독 압축파일이 아니라, 루트에 `plugin.json`이 있는 완전한 플러그인 패키지입니다.
 
 Plugin Creator에서 이 ZIP을 사용해 플러그인을 생성하거나, 편집 권한이 있는 동일한 패키지 ID의 기존 플러그인을 업데이트할 수 있습니다. 지원되는 설치·업데이트 흐름은 사용 중인 앱과 계정에 따라 다릅니다. ZIP을 개인 스킬 폴더에 그대로 풀어 넣는 0.x 설치 방식은 2.0의 기본 설치 방식이 아닙니다.
 
@@ -55,8 +55,8 @@ scripts/build_plugin.py        # 패키지·체크섬 재생성
 | 내장 스킬 | 역할 | 출처 |
 |---|---|---|
 | `choi-hayoung` | 하영 페르소나와 분석 경로 선택 | 이 저장소 |
-| `market-news-radar` | 금융 뉴스와 시장 확인 | 사용자 지정 로컬 스킬 |
-| `world-memory-autopilot` **0.17.0** | Notion World Memory | [WorldMemoryLite](https://github.com/devninjadev/WorldMemoryLite) |
+| `market-news-radar` **0.1.4** | 금융 뉴스와 시장 확인 | [market-news-radar](https://github.com/devninjadev/market-news-radar) |
+| `world-memory-autopilot` **0.24.2** | Notion World Memory | [WorldMemoryLite](https://github.com/devninjadev/WorldMemoryLite) |
 | `evidence-first-portfolio-advisor` | 증거 기반 종목·포트폴리오·백테스트 | [PortfolioAnalysisSkillChatGPT](https://github.com/devninjadev/PortfolioAnalysisSkillChatGPT) |
 
 개인 장부용 `portfolio-ledger-maintenance`는 포함하지 않습니다. 출처 커밋과 번들 조정 내역은 [BUNDLED-SOURCES.json](BUNDLED-SOURCES.json)에 기록합니다.
@@ -75,7 +75,7 @@ scripts/build_plugin.py        # 패키지·체크섬 재생성
 
 내장 스킬은 외부 스킬 설치 없이 읽을 수 있습니다. 다만 Python 계산, 외부 네트워크, 패키지 설치, 내장 인터랙티브 차트는 실제 세션에 해당 기능이 있어야 합니다. 포트폴리오 스킬은 원본의 Work Cloud 전용 문구를 실제 기능 확인 조건으로 조정했고, 근거·종목 식별·공급자·환율·수익률 검증 계약은 유지했습니다. 계산 도구가 없으면 검증된 계산을 수행한 척하지 않습니다.
 
-World Memory 0.17.0은 6개 매체의 웹 검색을 기본 수집 경로로 사용합니다. Market News Radar의 RSS 수집은 별도 분석 경로이며 World Memory의 새 정책을 덮어쓰지 않습니다.
+World Memory 0.24.2는 폭넓은 뉴스 검색과 보조 XML 피드를 함께 사용하고, 준비된 엔티티 확장에서는 보고서 생성 전에 검토를 완료합니다.
 
 ## World Memory 주의사항
 
@@ -102,11 +102,11 @@ python3 scripts/build_plugin.py
 
 각 내장 스킬의 계약 테스트와 패키지 검사를 사용합니다. 빌드 스크립트는 두 설정 파일의 이름·버전 일치, 아이콘 경로, 스킬 이름, 심볼릭 링크 제외, ZIP 무결성 및 패키지 파일의 원본 일치를 확인하고 SHA-256 체크섬을 생성합니다. 실제 대화 응답 및 선택적 외부 연동의 성공까지 보증하는 검사는 아닙니다.
 
-World Memory 0.17.0의 원본 전체 테스트는 모두 통과하지 않습니다. 286개 실행에서 실패 보고 13건·가져오기 오류 3건이 확인됐습니다. 이전 RSS·VIX 정책 기대값과 제거된 함수 참조가 남아 있으며, 이 번들은 원본을 임의 수정하지 않습니다. 실제 Notion·예약 실행 성공을 의미하지 않습니다.
+현재 개발 검사와 플러그인 검증은 BUNDLED-SOURCES.json의 verification에 기록합니다. 실제 Notion 쓰기·시장 커넥터·예약 실행은 오프라인 검증에 포함하지 않습니다.
 
 ## 버전
 
-현재 GitHub 릴리즈: **`2.1.4` (통합 플러그인)**
+현재 GitHub 릴리즈: **`2.1.5` (통합 플러그인)**
 
 - `2.1.0`: 분석 스킬 3개와 앱 연결 5개를 내장하고 World Memory를 0.17.0으로 동기화했습니다.
 - `2.0.0`: 독립 스킬에서 플러그인으로 전환. 플러그인 설정·아이콘·내장 `choi-hayoung`을 완전한 ZIP으로 배포하고 기존 사용자 전환 안내를 추가했습니다.
@@ -123,3 +123,9 @@ World Memory 0.17.0의 원본 전체 테스트는 모두 통과하지 않습니�
 ## 내장 스킬 원본 릴리즈 동기화
 
 PortfolioAnalysisSkillChatGPT 0.9.4, market-news-radar 0.1.1, WorldMemoryLite 0.17.1을 내장합니다. Paper Trading의 단일 심볼 일봉과 비어 있는 기업행동 구간을 호출 기록 보존 변환기로 검증하며, 미지원 기업행동과 미완료 페이지는 다음 출처로 넘깁니다. 기존 일반 ChatGPT 실행 기능 확인 조건은 보존합니다. 포트폴리오 175개 테스트가 통과했습니다. World Memory의 기존 VIX 기대값 실패는 유지됩니다.
+
+## 2.1.5 내장 스킬 동기화
+
+시황 도우미 **0.1.4**와 월드 메모리 **0.24.2**를 포함합니다. 운영 지침과 실행 코드는 해당 원본 버전을 사용하며, 플러그인 표시 정책만 기존 CHAT/CODEX로 맞췄습니다. 캐릭터 지침·이미지·포트폴리오 스킬·앱 연결과 시작 문구를 보존했습니다.
+
+계정 업데이트는 기존 파일을 삭제할 수 없어, 상류에서 제거된 월드 메모리 검사 세 개와 news_contract.py는 실행 코드가 없는 호환 파일로 남습니다. 나머지 개발 검사는 상류 0.24.2 소스로 갱신했습니다. 출처와 현재 검증 결과는 BUNDLED-SOURCES.json에 있습니다.

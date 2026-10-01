@@ -1,0 +1,6 @@
+interface:
+  display_name: "하영 (호환 진입점)"
+  short_description: "내장 choi-hayoung 스킬로 연결"
+  default_prompt: "하영아"
+policy:
+  allow_implicit_invocation: false
