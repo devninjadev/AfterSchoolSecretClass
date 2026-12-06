@@ -13,7 +13,7 @@ VALIDATOR = SKILL_ROOT / "scripts" / "validate_route.py"
 
 
 class PressureScenarioContractTests(unittest.TestCase):
-    def test_expected_routes_are_closed_and_authorization_safe(self) -> None:
+    def test_expected_routes_validate_without_legacy_actions(self) -> None:
         scenarios = json.loads(SCENARIOS.read_text(encoding="utf-8"))
         self.assertGreaterEqual(len(scenarios), 8)
         for scenario in scenarios:
@@ -26,8 +26,9 @@ class PressureScenarioContractTests(unittest.TestCase):
                 )
                 self.assertEqual(completed.returncode, 0, completed.stderr)
                 route = json.loads(completed.stdout)
-                if not scenario["explicit_write_authorized"]:
-                    self.assertEqual(route["write_intent"], "none")
+                self.assertEqual(route, scenario["expected_route"])
+                if route["request_class"] == "external_memory_request":
+                    self.assertFalse(route["needs_ninjaassist"])
 
     def test_generic_finance_does_not_request_persona(self) -> None:
         scenarios = {item["id"]: item for item in json.loads(SCENARIOS.read_text(encoding="utf-8"))}

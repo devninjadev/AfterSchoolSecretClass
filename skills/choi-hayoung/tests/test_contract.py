@@ -86,7 +86,6 @@ class PackageContractTests(unittest.TestCase):
             "references/investor-perspectives.md",
             "references/source-registry.md",
             "references/integrations.md",
-            "references/world-memory-read-bridge.md",
             "references/routing-contract.json",
             "references/source-migration.json",
             "scripts/select_opening.py",
