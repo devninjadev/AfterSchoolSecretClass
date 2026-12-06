@@ -1,6 +1,6 @@
 # After School Secret Class · 하영
 
-GitHub 패키지 2.2.4에는 NinjaAssist 0.18.13이 들어 있습니다. 이 캐릭터만 선택한 뒤 질문하면 됩니다. 별도 NinjaAssist 설치나 멘션은 필요하지 않습니다.
+GitHub 패키지 2.2.5에는 NinjaAssist 0.18.13이 들어 있습니다. 이 캐릭터만 선택한 뒤 질문하면 됩니다. 별도 NinjaAssist 설치나 멘션은 필요하지 않습니다.
 
 ## 시작하기
 
