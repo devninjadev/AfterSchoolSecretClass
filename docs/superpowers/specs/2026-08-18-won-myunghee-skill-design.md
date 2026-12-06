@@ -1,5 +1,7 @@
 # Won Myunghee ChatGPT Work Skill Design
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 Date: 2026-08-18
 
 Status: approved design

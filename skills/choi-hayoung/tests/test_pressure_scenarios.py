@@ -27,8 +27,6 @@ class PressureScenarioContractTests(unittest.TestCase):
                 self.assertEqual(completed.returncode, 0, completed.stderr)
                 route = json.loads(completed.stdout)
                 self.assertEqual(route, scenario["expected_route"])
-                if route["request_class"] == "external_memory_request":
-                    self.assertFalse(route["needs_ninjaassist"])
 
     def test_generic_finance_does_not_request_persona(self) -> None:
         scenarios = {item["id"]: item for item in json.loads(SCENARIOS.read_text(encoding="utf-8"))}

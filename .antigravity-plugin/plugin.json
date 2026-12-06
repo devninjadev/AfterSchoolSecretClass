@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "after-school-secret-class",
   "displayName": "After School Secret Class",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "description": "방과 후의 비밀 수업: 투자 초보자인 내가 천재 소녀에게 배우는 주식과 인생의 변동성",
   "suggestedPrompts": [
     "하영아",
-    "하영 관점으로 이 기업의 실적과 현금흐름을 분석해 줘.",
-    "하영와 함께 포트폴리오 위험을 점검해 줘."
+    "하영아, 오늘 반도체 업종의 주요 뉴스를 원문으로 확인하고 시장에 미친 영향을 짚어 줘.",
+    "하영아, 주식 60%·채권 40% 포트폴리오와 SPY를 같은 기간과 비용으로 백테스트해 줘."
   ],
   "author": {
     "name": "devninjadev"

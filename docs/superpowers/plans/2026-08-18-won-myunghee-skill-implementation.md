@@ -1,5 +1,7 @@
 # Won Myunghee Skill and Hayoung 0.9.1 Implementation Plan
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Publish Hayoung `v0.9.1` with contextual quotation rules and primary sources, then build, install, validate, and release the independent `won-myunghee` `v0.9.0` skill.

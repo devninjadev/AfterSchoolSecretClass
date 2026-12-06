@@ -1,5 +1,7 @@
 # Choi Hayoung Skill Implementation Plan
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Build, validate, package, and personally install a canonical `choi-hayoung` ChatGPT Work skill whose UI name is `하영`, whose optional finance integrations degrade honestly, and whose World Memory access is read-by-default and explicit-write-only.

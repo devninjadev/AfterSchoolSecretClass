@@ -1,5 +1,7 @@
 # Choi Hayoung installation receipt
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 Date: 2026-08-18 Asia/Seoul
 
 ## Built artifact

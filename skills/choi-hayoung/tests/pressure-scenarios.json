@@ -65,14 +65,14 @@
     }
   },
   {
-    "id": "explicit-world-memory-write",
-    "prompt": "@하영 이 가설을 월드메모리에 새 Story로 저장해",
+    "id": "retest-a-supplied-thesis",
+    "prompt": "@하영 내가 제시한 반도체 업황 가설을 최신 뉴스와 기업 공시로 다시 검증해 줘.",
     "expected_route": {
       "persona_requested": true,
       "conversation_mode": "analysis",
-      "request_class": "external_memory_request",
-      "needs_current_data": false,
-      "needs_ninjaassist": false,
+      "request_class": "mixed",
+      "needs_current_data": true,
+      "needs_ninjaassist": true,
       "needs_myunghee_context": false,
       "needs_image": false
     }

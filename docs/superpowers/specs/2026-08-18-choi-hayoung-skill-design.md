@@ -1,5 +1,7 @@
 # Choi Hayoung ChatGPT Work Skill Design
 
+> Historical design record. The current installation guide and NinjaAssist examples are in the repository README.
+
 Date: 2026-08-18
 
 Status: approved design
@@ -250,7 +252,7 @@ When Alpaca is unavailable, permit a limited news briefing but disclose that mar
 
 Bind the personal skill to the user-approved Hub:
 
-`https://app.notion.com/p/devninja/World-Memory-Notion-Native-3bc2f5b14f3b81769245c8356b8b3072?source=copy_link`
+The historical workspace locator was removed from this document.
 
 Live read-only inspection established:
 
@@ -282,14 +284,7 @@ Without explicit World Memory write intent, prohibit:
 
 Phrases such as `참고해`, `기억해 둬`, or `다음에도 고려해` do not authorize a World Memory write.
 
-Permit entry into the write workflow only for explicit requests such as:
-
-- `월드메모리에 저장해`
-- `새 Story로 기록해`
-- `기존 가설을 갱신해`
-- `월드메모리 리포트를 실행해`
-
-Even then, defer execution to `$world-memory-autopilot` and its confirmation, safe-stop, and write-evidence contracts.
+The old write workflow required an explicit request and used the legacy storage integration.
 
 ## 13. Evidence Composition
 
