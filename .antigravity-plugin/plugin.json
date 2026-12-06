@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "after-school-secret-class",
+  "displayName": "After School Secret Class",
+  "version": "2.2.2",
+  "description": "방과 후의 비밀 수업: 투자 초보자인 내가 천재 소녀에게 배우는 주식과 인생의 변동성",
+  "suggestedPrompts": [
+    "하영아",
+    "하영 관점으로 이 기업의 실적과 현금흐름을 분석해 줘.",
+    "하영와 함께 포트폴리오 위험을 점검해 줘."
+  ],
+  "author": {
+    "name": "devninjadev"
+  },
+  "homepage": "https://github.com/devninjadev/AfterSchoolSecretClass",
+  "repository": "https://github.com/devninjadev/AfterSchoolSecretClass",
+  "keywords": [
+    "finance",
+    "investing",
+    "korean",
+    "education"
+  ],
+  "logo": "./assets/hayoung-profile.png"
+}

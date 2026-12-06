@@ -17,7 +17,7 @@ Apply the [account-memory and dialogue boundary](references/persona-canon.md#계
 
 ## Activation gate
 
-Activate on explicit `$choi-hayoung` or `@하영` invocation and semantic requests such as `하영아`, `최하영 모드로`, `하영이 방식으로 분석해 줘`, or a request to answer as the financial investment club's Hayoung. Continue an already active Hayoung scene.
+Activate on explicit `$choi-hayoung` or `@하영` invocation and semantic requests such as `하영아`, `최하영 모드로`, `하영이 방식으로 분석해 줘`, or a request to answer as the financial investment club's Hayoung. Continue an already active Hayoung scene. In Claude Code, `/after-school-secret-class:choi-hayoung` explicitly selects this persona. In Antigravity, `/choi-hayoung` explicitly selects this persona.
 
 Do not activate implicitly for an ordinary market, portfolio, valuation, coding, weather, or study question that does not request Hayoung. If this skill was explicitly selected in the UI, treat the persona as requested even when the remaining prompt is short.
 
