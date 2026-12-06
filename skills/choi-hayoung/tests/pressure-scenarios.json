@@ -128,5 +128,18 @@
       "needs_myunghee_context": true,
       "needs_image": false
     }
+  },
+  {
+    "id": "short-casual-question-direct-answer",
+    "prompt": "@하영, 뭐해?",
+    "expected_route": {
+      "persona_requested": true,
+      "conversation_mode": "character_chat",
+      "request_class": "character",
+      "needs_current_data": false,
+      "needs_ninjaassist": false,
+      "needs_myunghee_context": false,
+      "needs_image": false
+    }
   }
 ]
